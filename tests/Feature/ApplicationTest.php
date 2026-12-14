@@ -2,7 +2,6 @@
 
 namespace Tests\Feature;
 
-use App\Enums\ApplicationStatus;
 use App\Models\Application;
 use App\Models\Branch;
 use App\Models\Car;
