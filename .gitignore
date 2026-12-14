@@ -1,20 +1,38 @@
+# --- Настройки окружения (секреты!) ---
+/.env
+/.env.backup
+/.env.production
+ 
+# --- Зависимости (восстанавливаются командами) ---
 /vendor
 /node_modules
 /public/build
 /public/hot
 /public/storage
+ 
+# --- Базa данных (данные, не код) ---
+/database/database.sqlite
+/database/*.sqlite
+*.sqlite-journal
+ 
+# --- Кэш, сессии, логи Laravel ---
 /storage/*.key
-/storage/framework/*
+/storage/*.pid
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
 /storage/logs/*.log
 /bootstrap/cache/*.php
-.env
-.env.backup
-.env.production
-/database/database.sqlite
-.phpunit.cache
-.phpunit.result.cache
-.idea
+ 
+# --- Тесты ---
+/.phpunit.cache
+/.phpunit.result.cache
+ 
+# --- Редакторы и ОС ---
+/.idea
 .vscode/*
 !.vscode/extensions.json
 .DS_Store
 Thumbs.db
+ 
